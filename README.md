@@ -77,6 +77,6 @@ Python, Google Colab, YouTube Data API v3, pandas, Hugging Face Transformers (XL
 - `final_data.csv`: cleaned dataset with sentiment labels
 
 ## 9. 
-- Yumna Asad
+- Muhammad Hassan
 - f2024376191
 - Course: Big Data Analytics
